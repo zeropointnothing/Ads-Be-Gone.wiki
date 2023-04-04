@@ -15,6 +15,9 @@ tbd
 ## OPERA
 tbd
 
+## FIREFOX
+UNSUPPORTED
+
 ***
 
 NOTE
