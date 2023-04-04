@@ -14,3 +14,9 @@ tbd
 
 ## OPERA
 tbd
+
+***
+
+NOTE
+
+If you want the stable version of Ads, Be Gone!, download the zip from the main branch. If you want the 'destructive' version, get it from the releases tab.
