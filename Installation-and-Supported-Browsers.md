@@ -1,3 +1,14 @@
+## Supported Browsers
+*(Mostly Chromium based browsers.)*
+- Microsoft Edge
+- Google Chrome
+
+## Unsupported Browsers
+*(Support for these browsers will be added in the future, but will not be the main focus of development.)*
+- Firefox
+
+***
+
 Installing ABG is pretty simple, but at the moment different from most extensions due to it not being available in stores.
 
 Keep in mind, this extension is designed and tested for Microsoft Edge *first.* (Yes, I am an Edge user). Support for other browsers will come later as I have more people to help test it. However, they work similarly so it shouldn't be a problem. More support will come to other browsers over time.
@@ -10,13 +21,13 @@ Keep in mind, this extension is designed and tested for Microsoft Edge *first.* 
 4. Check to see if it was properly loaded by opening a new page and running the extension.
 
 ## GOOGLE CHROME
-tbd
+1. Open settings
+2. Navigate to the Extensions page
+3. Enable Developer Mode
+4. Click "Load Unpacked" and select the Ads-Be-Gone-main folder.
 
 ## OPERA
 tbd
-
-## FIREFOX
-UNSUPPORTED
 
 ***
 
