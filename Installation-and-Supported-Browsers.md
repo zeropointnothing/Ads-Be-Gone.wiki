@@ -4,7 +4,7 @@
 - Google Chrome
 
 ## Unsupported Browsers
-*(Support for these browsers will be added in the future, but will not be the main focus of development.)*
+*(Support for these browsers will be added in the future but will not be the main focus of development.)*
 - Firefox
 
 ***
