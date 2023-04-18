@@ -13,6 +13,7 @@ Installing ABG is pretty simple, but at the moment different from most extension
 
 Keep in mind, this extension is designed and tested for Microsoft Edge *first.* (Yes, I am an Edge user). Support for other browsers will come later as I have more people to help test it. However, they work similarly so it shouldn't be a problem. More support will come to other browsers over time.
 
+1. (for all browsers) Click the green "Code" button and select Download Zip.
 ## MICROSOFT EDGE
 
 1. Open the extensions page in the browser after unzipping the downloaded files.
