@@ -1,7 +1,8 @@
 ## Supported Browsers
 *(Mostly Chromium based browsers.)*
-- Microsoft Edge
+- Microsoft Edge - edge://extensions/
 - Google Chrome
+- Opera/Opera GX
 
 ## Unsupported Browsers
 *(Support for these browsers will be added in the future but will not be the main focus of development.)*
@@ -28,7 +29,10 @@ Keep in mind, this extension is designed and tested for Microsoft Edge *first.* 
 4. Click "Load Unpacked" and select the Ads-Be-Gone-main folder.
 
 ## OPERA
-tbd
+1. Go to the extensions settings page through the side bar
+2. Enable Developer Mode
+3. Click "Load Unpacked" and select the Ads-Be-Gone-main folder
+4. Make sure the extension labeled "Ads, Be Gone!" is enabled.
 
 ***
 
